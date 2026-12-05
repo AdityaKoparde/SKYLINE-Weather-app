@@ -1,7 +1,7 @@
 import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 import type { NextConfig } from "next";
 
-initOpenNextCloudflareForDev({ configPath: "/.wrangler.jsonc" });
+initOpenNextCloudflareForDev({ configPath: "./freebuff.wrangler.jsonc" });
 
 const nextConfig: NextConfig = {};
 
